@@ -8,8 +8,8 @@ Two gaps between how operations are supposed to run and how they're actually run
 2. **`.claude/HANDOFF.md` is stale** (dated 2026-08-21, ~3.5 months behind `git log`). Its own "next action" — 3 residual governance gaps (mechanical launch-gate for blank-`Approved`, wire the audit line, resolve symlink=live) plus "teach `update-config`" — is still open. Confirmed: `data/audit/` is an empty directory; the audit line was never wired.
 
 ## Triage — the 20 entries, grouped by root habit (done; `tune-skills` process step 1-2)
-- **A. Verify discipline — believe the live system, not indirect evidence** (08-30, 09-04 ×2, 09-14 "assuming vs seeing", 09-14 "wrong card type"). Highest priority: this is the one that *recurred* after being marked applied.
-- **B. Bulk-operation discipline** (08-25 batching, 08-26 Beckett-per-brand, 08-26 exclusion-at-every-stage, 09-14 rate-limit modeling).
+- **A. Verify discipline — believe the live system, not indirect evidence** (08-30, 09-04 ×2, 09-14 "assuming vs seeing", 09-14 "wrong item type"). Highest priority: this is the one that *recurred* after being marked applied.
+- **B. Bulk-operation discipline** (08-25 batching, 08-26 catalog-per-brand, 08-26 exclusion-at-every-stage, 09-14 rate-limit modeling).
 - **C. Autonomy/approval envelope** (09-05 spawn-authorization, 09-14 "hung up asking 5 approvals" — already has an escalated fix proposed in the log itself, 10-31 backfill-after-fix norm).
 - **D. Research-gate rigor** (09-06 validate-the-path, 09-12 marginal-cost framing, 09-12 semantic-fork-as-question, 09-21 don't-assert-absence ×2, 11-28 match-production-tool-stack).
 - **E. Small singles** (08-24 report-at-user-visible-unit, 10-17 pre-launch-copy).

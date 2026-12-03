@@ -12,7 +12,7 @@ description: >
 ## Service Workers
 
 **Cache versioning strategy:**
-- Bump the cache key string (e.g. `wish-hunt-v16`) on every significant content change
+- Bump the cache key string (e.g. `myapp-v16`) on every significant content change
 - Old cache keys are deleted in the `activate` event — always filter out current key
 - `skipWaiting()` + `clients.claim()` makes the new SW take over immediately
 
@@ -105,7 +105,7 @@ function themeColor(hex) {
 ## localStorage State Management
 
 **Key conventions:**
-- Namespace keys to the app and version: `wish_state_v1`, `wish_setup_v1`
+- Namespace keys to the app and version: `appname_state_v1`, `appname_setup_v1`
 - Bump key version when the schema changes — don't migrate, let it reset cleanly
 - Separate keys for separate concerns (setup config vs. game state vs. theme)
 
