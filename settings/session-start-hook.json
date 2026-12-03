@@ -1,0 +1,18 @@
+{
+  "_comment": "Reference snippet. install.sh merges this into ~/.claude/settings.json. The command path is rewritten to the local dev-system checkout at install time.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/dev-system/session-init/session-init.sh",
+            "timeout": 10,
+            "statusMessage": "Running session initiation"
+          }
+        ]
+      }
+    ]
+  }
+}
