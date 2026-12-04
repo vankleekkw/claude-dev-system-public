@@ -45,7 +45,12 @@ mkdir -p "$CLAUDE/skills/initialize"
 cp "$REPO/bootstrap/initialize/SKILL.md" "$CLAUDE/skills/initialize/SKILL.md"
 echo "  stub   -> $CLAUDE/skills/initialize/SKILL.md"
 
-# 3. Link the global feedback log into the repo (batch-committed on /tune-skills)
+# 3. Link the global feedback log into the repo (batch-committed on /tune-skills).
+#    Self-heal: a fresh checkout (e.g. the public mirror, which doesn't ship
+#    data/) won't have this file yet — create an empty log rather than symlink
+#    to nothing.
+mkdir -p "$REPO/data/feedback"
+[ -f "$REPO/data/feedback/log.md" ] || echo "# Feedback log" > "$REPO/data/feedback/log.md"
 ln -sfn "$REPO/data/feedback/log.md" "$CLAUDE/feedback/log.md"
 echo "  log    -> $CLAUDE/feedback/log.md"
 

@@ -54,8 +54,8 @@ curl -fsSL https://raw.githubusercontent.com/vankleekkw/claude-dev-system-public
 ```
 
 Then in Claude Code, type **`/initialize`** — it clones this repo to
-`~/GitHub/claude-dev-system/` (visible, browsable like any other project), symlinks
-`~/.claude/dev-system` to it for back-compat, and runs `install.sh`. Re-run
+`~/GitHub/claude-dev-system-public/` (visible, browsable like any other project),
+symlinks `~/.claude/dev-system` to it for back-compat, and runs `install.sh`. Re-run
 `/initialize` anytime to refresh.
 
 ## The governance model, in brief
